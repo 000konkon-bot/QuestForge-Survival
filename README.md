@@ -30,8 +30,7 @@ Trong các game 2D sinh tồn, hệ thống nhiệm vụ cố định thường 
 
 ## Link Demo & Tài nguyên
 - **Repository:** https://github.com/000konkon-bot/QuestForge-Survival
-- **Release `v1.0`:** `[Dán link Release v1.0]`
-- **Video Demo:** `[Dán link video demo công khai]`
+- **Video Demo:** https://drive.google.com/drive/folders/1f0lzQiSc618GQsF1ClMUFPCPhphXkjoI?usp=sharing
 - **Google Sheets:** https://docs.google.com/spreadsheets/d/1nUzFkfK0MeO4Y60VqEml9_IVbMtLA7y7rCfZR4zGkYs/edit?usp=sharing
 
 ## Cách chạy hệ thống
